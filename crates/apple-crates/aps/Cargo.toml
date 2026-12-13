@@ -1,0 +1,22 @@
+[package]
+name = "aps"
+license = "MPL-2.0"
+version = "0.1.0"
+edition = "2024"
+description = "Apple Push Service device activation and courier connections"
+repository = "https://github.com/Dadoum/apple-crates"
+
+[dependencies]
+apple-certificates.workspace = true
+bytes = "1"
+plist.workspace = true
+plist-macros.workspace = true
+reqwest = { workspace = true, features = ["form"] }
+sha1.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["net", "io-util", "time"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+rsa = "0.9.10"
+serde = { version = "1", features = ["derive"] }
+uuid = { version = "1", features = ["v4"] }
+x509-cert = "0.2.5"

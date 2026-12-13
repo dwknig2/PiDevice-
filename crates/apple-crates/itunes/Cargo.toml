@@ -1,0 +1,18 @@
+[package]
+name = "itunes"
+license = "MPL-2.0"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+adi.workspace = true
+grandslam.workspace = true
+plist.workspace = true
+plist-macros.workspace = true
+
+reqwest.workspace = true
+thiserror.workspace = true
+
+base64 = "0.22.1"
+uuid = { version = "1.19.0", features = ["v4"] }
